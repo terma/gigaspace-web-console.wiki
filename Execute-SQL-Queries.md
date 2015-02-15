@@ -1,1 +1,1 @@
-![](https://github.com/terma/gigaspace-sql-console/wiki/Execute-SQL-Queries/img/start.png)
+![](img/start.png)
