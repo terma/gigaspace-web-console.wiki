@@ -1,3 +1,3 @@
-* [Execute-SQL-Queries]
-* Check Types registered in Space
-* Copy data between spaces
+* [Execute SQL Queries](https://github.com/terma/gigaspace-sql-console/wiki/Execute-SQL-Queries)
+* Types registered in Space
+* Copy Space Data
